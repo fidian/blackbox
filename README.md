@@ -1,3 +1,5 @@
+> **Archived:** This repository is no longer maintained and has been archived. It is kept read-only for reference. The original project, [StackExchange/blackbox](https://github.com/StackExchange/blackbox), is also archived.
+
 BlackBox
 ========
 
